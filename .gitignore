@@ -1,0 +1,26 @@
+# Fichiers ignorés par Git (ils ne sont pas envoyés sur GitHub)
+__pycache__/
+*.pyc
+
+# Images (lourdes, et à ne pas publier)
+donnees/
+dataset/
+
+# Poids et modèles (lourds)
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Résultats exportés
+*.json
+!imagenet_class_index.json
+
+# Environnements virtuels et fichiers de l'éditeur
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
